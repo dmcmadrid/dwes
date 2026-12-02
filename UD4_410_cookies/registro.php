@@ -10,8 +10,7 @@ if (isset($_POST['enviar'])) {
     $password = trim($_POST['password']);
 
     // 2. Validamos que ha rellenado los dos campos
-    if (empty($usuario) || empty($password)) {
-        $error = "Debes introducir un usuario y una contraseña";
+    if (empty($usuario) || empty($password)) {        $error = "Debes introducir un usuario y una contraseña";
         include "autenticacion.php";
 
     // 3. Comprobamos usuario y contraseña (como en la diapositiva 29)
