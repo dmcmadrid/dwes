@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>402 Formulario</title>
+</head>
+<body>
+<h1>Formulario de datos personales</h1>
+
+<form action="402formulario.php" method="POST">
+    <p>
+        <label for="nombre">Nombre y apellidos</label>
+        <input type="text" id="nombre" name="nombre">
+    </p>
+    <p>
+        <label for="email">Email</label>
+        <input type="text" id="email" name="email">
+    </p>
+    <p>
+        <label for="url">URL página personal</label>
+        <input type="text" id="url" name="url">
+    </p>
+    <p>
+        Sexo:
+        <input type="radio" id="hombre" name="sexo" value="Hombre">
+        <label for="hombre">Hombre</label>
+        <input type="radio" id="mujer" name="sexo" value="Mujer">
+        <label for="mujer">Mujer</label>
+        <input type="radio" id="otro" name="sexo" value="Otro">
+        <label for="otro">Otro</label>
+    </p>
+    <p>
+        <label for="convivientes">Número de convivientes en el domicilio</label>
+        <input type="text" id="convivientes" name="convivientes">
+    </p>
+    <p>
+        Aficiones:
+        <input type="checkbox" id="leer" name="aficiones[]" value="Leer">
+        <label for="leer">Leer</label>
+        <input type="checkbox" id="deporte" name="aficiones[]" value="Deporte">
+        <label for="deporte">Deporte</label>
+        <input type="checkbox" id="musica" name="aficiones[]" value="Música">
+        <label for="musica">Música</label>
+        <input type="checkbox" id="viajar" name="aficiones[]" value="Viajar">
+        <label for="viajar">Viajar</label>
+        <input type="checkbox" id="videojuegos" name="aficiones[]" value="Videojuegos">
+        <label for="videojuegos">Videojuegos</label>
+    </p>
+    <p>
+        <label for="menu">Menú favorito</label><br>
+        <select id="menu" name="menu[]" multiple size="5">
+            <option value="Paella">Paella</option>
+            <option value="Cocido">Cocido</option>
+            <option value="Tortilla">Tortilla</option>
+            <option value="Lentejas">Lentejas</option>
+            <option value="Pizza">Pizza</option>
+        </select>
+    </p>
+    <p>
+        <input type="submit" name="btnEnviar" value="Enviar">
+    </p>
+</form>
+
+</body>
+</html>
