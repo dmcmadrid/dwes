@@ -9,7 +9,6 @@
 <h1>Iniciar sesión</h1>
 
 <?php
-// Si registro.php nos ha incluido con un error, lo mostramos
 if (isset($error)) {
     echo "<p style='color:red'>" . $error . "</p>";
 }
