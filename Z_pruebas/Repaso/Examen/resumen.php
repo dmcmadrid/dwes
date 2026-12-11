@@ -33,11 +33,14 @@ function resumirRecargas(array $recargas): array
 
     $conectores = [];
     foreach ($recargas as $r) {
-        if (!isset($conectores["conector"]) === $r["conector"]) {
-            $conectores ["porConector"] = ["conector"=>$r["conector"],"cantidad"=>0,"minutos"=>0];
+        if (!isset ($conectores [$r["conector"]])) {
+            $conectores = ["conector" => $r["conector"], "cantidad" => 0, "minutos" => 0];
+            $conectores ["cantidad"]++;
+            $conectores ["minutos"] += $r["minutos"];
         }
 
     }
+
 
     return $resultado = [];
 }
