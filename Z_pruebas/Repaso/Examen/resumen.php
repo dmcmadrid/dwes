@@ -34,9 +34,9 @@ function resumirRecargas(array $recargas): array
     $conectores = [];
     foreach ($recargas as $r) {
         if (!isset ($conectores [$r["conector"]])) {
-            $conectores = ["conector" => $r["conector"], "cantidad" => 0, "minutos" => 0];
-            $conectores ["cantidad"]++;
-            $conectores ["minutos"] += $r["minutos"];
+            $conectores [$r["conector"]] = ["Cantidad" => 0, "Minutos" => 0];
+
+
         }
 
     }
